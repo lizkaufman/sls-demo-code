@@ -17,6 +17,6 @@
   },
   "homepage": "https://github.com/lizkaufman/sls-demo-code#readme",
   "dependencies": {
-    "uuid": "^8.1.0"
+    "uuid": "^14.0.0"
   }
 }
